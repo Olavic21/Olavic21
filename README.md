@@ -1,78 +1,109 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:4B0082,100:00D4FF&height=200&section=header&text=OLAMA%20VICTOIRE%20AIM%C3%89&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Engineering%20Student%20%7C%20Developer%20%7C%20Tech%20Enthusiast&descAlignY=58&descSize=15" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+profile!;Building+solutions+with+code;Exploring+Software+Engineering;Learning+%7C+Building+%7C+Improving" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:075985,100:00D9FF&height=220&section=header&text=OLAVIC21&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=GROWING%20THROUGH%20TECHNOLOGY&descSize=17&descAlignY=60&descColor=FFFFFF" width="100%"/>
 
 <br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/Olavic21?style=for-the-badge&logo=github&color=181717)](https://github.com/Olavic21)
-[![GitHub stars](https://img.shields.io/github/stars/Olavic21?style=for-the-badge&logo=github&color=yellow)](https://github.com/Olavic21)
+<img src="https://github.com/Olavic21.png" width="155" style="border-radius:50%;" alt="Olavic21 Profile Picture"/>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Software+Engineering+Student;Backend+Development+Enthusiast;Cloud+%26+Network+Explorer;Building+Ideas+Into+Technology" />
+
+<br/>
+
+[![GitHub followers](https://img.shields.io/github/followers/Olavic21?style=flat-square&color=00D9FF&label=FOLLOWERS)](https://github.com/Olavic21)
+[![GitHub stars](https://img.shields.io/github/stars/Olavic21?style=flat-square&color=168BFF&label=TOTAL%20STARS)](https://github.com/Olavic21)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## `01` — WHO AM I?
 
-Hello! I'm **Olama Victoire Aimé**, an engineering student at **SUP'PTIC (Cameroon)**, passionate about software development, computer science and emerging technologies.
+```python
+class Olavic21:
 
-I enjoy transforming ideas into practical solutions through programming, software architecture and experimentation.
+    def __init__(self):
+        self.name = "Olama Victoire Aimé"
+        self.username = "Olavic21"
+        self.education = "Engineering Student @ SUP'PTIC"
+        self.location = "Cameroon 🇨🇲"
 
-- 🎓 Engineering student at SUP'PTIC.
-- 💻 Interested in Software Engineering and Full-Stack Development.
-- 🚀 Exploring Backend Development, Cloud Computing and Cybersecurity.
-- 🐍 Working with Python and modern development technologies.
-- 🌱 Always learning and improving my technical skills.
-- 🎯 My goal: Become an excellent software engineer and build impactful digital solutions.
+        self.interests = [
+            "Software Engineering",
+            "Backend Development",
+            "Cloud Computing",
+            "Computer Networks",
+            "Cybersecurity"
+        ]
+
+        self.current_focus = [
+            "Building APIs",
+            "Understanding Infrastructure",
+            "Improving Software Architecture"
+        ]
+
+    def motto(self):
+        return "Growing through Technology."
+
+
+me = Olavic21()
+```
+
+I am an engineering student passionate about understanding how technology works behind the scenes.
+
+From software development to cloud infrastructure and computer networks, I enjoy exploring the systems that power our digital world.
+
+My philosophy is simple: **Learn deeply, build consistently, and grow continuously.**
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## `02` — TECHNOLOGY ECOSYSTEM
 
 ### Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" />
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css&theme=dark" />
 </p>
 
-### Frameworks & Technologies
+### Backend & Databases
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=fastapi,react,tailwind,docker,postgresql,sqlite" />
+<img src="https://skillicons.dev/icons?i=fastapi,postgresql,sqlite&theme=dark" />
 </p>
 
-### Development Tools
+### Frontend Development
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,postman" />
+<img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" />
+</p>
+
+### Infrastructure & Development Tools
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman&theme=dark" />
 </p>
 
 ---
 
-## 📊 GitHub Statistics
+## `03` — GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Olavic21&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Olavic21&show_icons=true&hide_border=true&bg_color=101827&title_color=00D9FF&icon_color=168BFF&text_color=FFFFFF&count_private=true"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Olavic21&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Olavic21&layout=compact&hide_border=true&bg_color=101827&title_color=00D9FF&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=Olavic21&hide_border=true&background=101827&ring=00D9FF&fire=168BFF&currStreakLabel=00D9FF&sideLabels=FFFFFF&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
 
 </div>
 
 ---
 
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Olavic21&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🐍 Contribution Activity
+## `04` — CONTRIBUTION NETWORK
 
 <div align="center">
 
@@ -82,34 +113,36 @@ I enjoy transforming ideas into practical solutions through programming, softwar
 
 ---
 
-## 🚀 Featured Projects
+## `05` — PROJECTS & ENGINEERING
 
-I enjoy building practical solutions and exploring different areas of software engineering.
+I am interested in building solutions across different areas of technology.
 
-My interests include:
+| Domain | Focus |
+|---|---|
+| Backend Engineering | APIs, server-side applications |
+| Cloud Computing | Infrastructure and deployment |
+| Networking | Network architecture and administration |
+| Cybersecurity | Network security and system protection |
+| Software Development | Application design and implementation |
 
-- 🌐 Web Applications & API Development
-- ☁️ Cloud Computing & Infrastructure
-- 🔐 Cybersecurity & Network Administration
-- 📱 Mobile Application Development
-- 🤖 Artificial Intelligence & Automation
-
-Explore my repositories:
+**Explore my work:**
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github)](https://github.com/Olavic21?tab=repositories)
+<a href="https://github.com/Olavic21?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-00D9FF?style=for-the-badge&logo=github&logoColor=101827"/>
+</a>
 
 </div>
 
 ---
 
-## 📫 Connect With Me
+## `06` — CONNECT
 
 <div align="center">
 
 <a href="https://github.com/Olavic21">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-101827?style=for-the-badge&logo=github&logoColor=00D9FF"/>
 </a>
 
 </div>
@@ -118,10 +151,14 @@ Explore my repositories:
 
 <div align="center">
 
-### 💡 "Great things are built one line of code at a time."
+### BUILD. CONNECT. INNOVATE.
 
-<img src="https://komarev.com/ghpvc/?username=Olavic21&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge" />
+**Growing through Technology.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:4B0082,100:090979&height=100&section=footer" width="100%"/>
+<img src="https://komarev.com/ghpvc/?username=Olavic21&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:075985,100:101827&height=120&section=footer" width="100%"/>
 
 </div>
